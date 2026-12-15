@@ -4,6 +4,8 @@ import crypto from "node:crypto";
 import express from "express";
 import { StreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/streamableHttp.js";
 import { createServer } from "./server.js";
+import { webcrypto } from "node:crypto";
+if (!globalThis.crypto) globalThis.crypto = webcrypto; // Node 18 fix
 import { checkEnv, upload, extFor, MAX_BYTES } from "./bunny.js";
 import { getTicket, isOpen, MAX_FILES } from "./uploads.js";
 import { uploadPage } from "./page.js";
