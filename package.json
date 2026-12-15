@@ -1,0 +1,21 @@
+{
+  "name": "bunny-images-mcp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/http.js",
+  "scripts": {
+    "start": "node src/http.js",
+    "start:local": "node src/stdio.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "express": "^5.3.0",
+    "zod": "^4.6.7"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  }
+}
